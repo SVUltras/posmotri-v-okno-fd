@@ -132,6 +132,7 @@ ol {
 }
 
 .content__video-card-title {
+  margin-bottom: 6px;
   font-family: Oswald, sans-serif;
   font-size: 30px;
   font-weight: 700;
@@ -200,6 +201,7 @@ ol {
 
 .search-form__textfield {
   width: 225px;
+  min-height: 27px;
   border: none;
   border-top: 1px solid currentColor;
   border-bottom: 1px solid currentColor;
@@ -240,10 +242,11 @@ ol {
 }
 
 .button {
+  min-height: 34px;
   border: 1px solid currentColor;
   color: inherit;
   font-family: inherit;
-  font-size: 18px;
+  font-size: inherit;
   font-weight: 700;
   background-color: transparent;
   cursor: pointer;
@@ -251,14 +254,13 @@ ol {
 
 .search-form__submit-button {
   width: 194px;
-  min-height: 34px;
   align-self: flex-end;
 }
 
 .more-button {
   width: 100%;
-  min-height: 34px;
 }
+
 .button:hover {
   text-decoration: underline;
 }
